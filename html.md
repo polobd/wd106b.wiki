@@ -22,7 +22,7 @@ XXXXX
 [YouTube](http://tw.youtube.com)
 
 
-this is _CCC_ speaking
+this is *_CCC_* speaking
 
 ## Table
  
