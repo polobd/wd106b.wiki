@@ -21,7 +21,7 @@ XXXXX
 
 [YouTube](http://tw.youtube.com)
 
-![]https://goo.gl/images/hbR4Hj)
+![](https://goo.gl/images/hbR4Hj)
 
 this is *CCC* speaking
 
