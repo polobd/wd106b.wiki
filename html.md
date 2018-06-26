@@ -28,4 +28,13 @@ this is *CCC* speaking
 ## 項目
 
 * item1
- 
+* item2
+* item3
+* item4
+* item5
+
+1. item1
+2. item2
+3. item3
+4. item4
+5. item5
