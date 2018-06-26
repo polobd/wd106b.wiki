@@ -21,7 +21,7 @@ XXXXX
 
 [YouTube](http://tw.youtube.com)
 
-![](https://goo.gl/images/hbR4Hj)
+![](https://www.dutchwebdesign.nl/wp-content/uploads/2011/02/html5-1920x1200-410x256.png)
 
 this is *CCC* speaking
 
